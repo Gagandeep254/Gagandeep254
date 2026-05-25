@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Gagandeep Kaur 👋
 
-<!--
-**Gagandeep254/Gagandeep254** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Aspiring AI/ML Engineer passionate about Generative AI, Machine Learning, and AI-powered application development.
 
-Here are some ideas to get you started:
+## 💻 Skills
+- Python
+- Machine Learning
+- Deep Learning
+- NLP
+- Generative AI
+- Streamlit
+- HTML/CSS/JavaScript
+- PHP & MySQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects
+- Blog Writing Agent
+- LinkedIn Post Generator
+- AI Email Generator
+- AI App Builder
+- AI Integration Platform (In Progress)
+
+## 🌱 Currently Learning
+- Advanced Machine Learning
+- Deep Learning
+- Full Stack AI Applications
+
+## 📫 Connect With Me
+- LinkedIn: Paste your LinkedIn profile link here
