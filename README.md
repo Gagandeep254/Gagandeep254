@@ -16,7 +16,7 @@ A series of AI tools that will come together as one **AI Integration Platform**:
 | Project | What it does | Status |
 |---|---|---|
 | [Blog Writing Agent](https://github.com/Gagandeep254/blog-writing-agent) | Multi-step agent that writes SEO-ready blog posts on target length, with an editor review, revisions and an honest quality report | Live |
-| LinkedIn Post Generator | Turns an idea or an article into ready-to-post LinkedIn content in your own tone | In progress |
+| [LinkedIn Post Generator](https://github.com/Gagandeep254/linkedin-post-generator) | Turns an idea or an article into ready-to-publish LinkedIn posts, with the hook before "see more", the right length and an editor review | Live |
 | AI Email Generator | Writes clear, professional emails from a few bullet points | Planned |
 | AI App Builder | Generates a working starter app from a plain-English description | Planned |
 | AI Integration Platform | All of the above in one place, behind one API and one interface | Planned |
