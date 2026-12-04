@@ -1,28 +1,40 @@
-# Hi, I'm Gagandeep Kaur 👋
+# Hi, I'm Gagandeep Kaur
 
-🚀 Aspiring AI/ML Engineer passionate about Generative AI, Machine Learning, and AI-powered application development.
+**AI/ML Engineer · Python Developer**
 
-## 💻 Skills
-- Python
-- Machine Learning
-- Deep Learning
-- NLP
-- Generative AI
-- Streamlit
-- HTML/CSS/JavaScript
-- PHP & MySQL
+I build practical generative AI tools: agents that plan, write, review and check their own
+work. Most of what I make runs on Python, FastAPI and Streamlit, and works with local models
+through Ollama as well as cloud LLM APIs.
 
-## 🚀 Projects
-- Blog Writing Agent
-- LinkedIn Post Generator
-- AI Email Generator
-- AI App Builder
-- AI Integration Platform (In Progress)
+I care about AI output you can actually trust, so my projects measure their own results
+(word counts, SEO checks, quality scores) instead of just hoping the model got it right.
 
-## 🌱 Currently Learning
-- Advanced Machine Learning
-- Deep Learning
-- Full Stack AI Applications
+## What I'm building
 
-## 📫 Connect With Me
-- LinkedIn: Paste your LinkedIn profile link here
+A series of AI tools that will come together as one **AI Integration Platform**:
+
+| Project | What it does | Status |
+|---|---|---|
+| [Blog Writing Agent](https://github.com/Gagandeep254/blog-writing-agent) | Multi-step agent that writes SEO-ready blog posts on target length, with an editor review, revisions and an honest quality report | Live |
+| LinkedIn Post Generator | Turns an idea or an article into ready-to-post LinkedIn content in your own tone | In progress |
+| AI Email Generator | Writes clear, professional emails from a few bullet points | Planned |
+| AI App Builder | Generates a working starter app from a plain-English description | Planned |
+| AI Integration Platform | All of the above in one place, behind one API and one interface | Planned |
+
+## Tech I work with
+
+**AI and ML:** Machine Learning · Deep Learning · NLP · Generative AI · LLM agents · Prompt engineering
+
+**Backend and tools:** Python · FastAPI · Pydantic · Streamlit · Ollama · Pytest · Docker · GitHub Actions
+
+**Web:** HTML · CSS · JavaScript · PHP · MySQL
+
+## Currently learning
+
+- Advanced machine learning and deep learning
+- Building reliable LLM agents (evaluation, guardrails, tool use)
+- Full-stack AI applications
+
+## Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Gagandeep%20Kaur-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gagandeep-kaur-a2784a354)
