@@ -11,7 +11,7 @@ I care about AI output you can actually trust, so my projects measure their own 
 
 ## What I'm building
 
-A series of AI tools that will come together as one **AI Integration Platform**:
+A series of AI tools that come together in one **AI Integration Platform**:
 
 | Project | What it does | Status |
 |---|---|---|
@@ -19,7 +19,7 @@ A series of AI tools that will come together as one **AI Integration Platform**:
 | [LinkedIn Post Generator](https://github.com/Gagandeep254/linkedin-post-generator) | Turns an idea or an article into ready-to-publish LinkedIn posts, with the hook before "see more", the right length and an editor review | Live |
 | [AI Email Generator](https://github.com/Gagandeep254/ai-email-generator) | Turns a goal and a few key points into a ready-to-send email: every point covered, a subject that works, and an honest quality score | Live |
 | [AI App Builder](https://github.com/Gagandeep254/ai-app-builder) | Turns an app idea into a working Streamlit app, runs it headless, clicks every button and repairs what breaks | Live |
-| AI Integration Platform | All of the above in one place, behind one API and one interface | Planned |
+| [AI Integration Platform](https://github.com/Gagandeep254/ai-integration-platform) | All of the above in one place: workflows that chain the tools (one topic becomes a blog post, a LinkedIn post and an email), background jobs, history, one API and one web app | Live |
 
 ## Tech I work with
 
