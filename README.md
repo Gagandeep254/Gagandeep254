@@ -21,11 +21,19 @@ A series of AI tools that come together in one **AI Integration Platform**:
 | [App Builder](https://github.com/Gagandeep254/app-builder) | Turns an app idea into a working Streamlit app, runs it headless, clicks every button and repairs what breaks | Live |
 | [AI Integration Platform](https://github.com/Gagandeep254/ai-integration-platform) | All of the above in one place: workflows that chain the tools (one topic becomes a blog post, a LinkedIn post and an email), background jobs, history, one API and one web app | Live |
 
+## Machine learning projects
+
+| Project | What it does |
+|---|---|
+| [Customer Churn Prediction (MLOps)](https://github.com/Gagandeep254/churn-mlops) | Predicts which telecom customers will leave and explains why. Optuna-tuned models, MLflow tracking and model registry, a FastAPI service with SHAP reasons, a Streamlit app, Docker, CI and drift monitoring. Catches 78% of churners (ROC-AUC 0.84) |
+
 ## Tech I work with
 
 **AI and ML:** Machine Learning · Deep Learning · NLP · Generative AI · LLM agents · Prompt engineering
 
 **Backend and tools:** Python · FastAPI · Pydantic · Streamlit · Ollama · Pytest · Docker · GitHub Actions
+
+**MLOps:** scikit-learn · XGBoost · MLflow · Optuna · SHAP · Evidently
 
 **Web:** HTML · CSS · JavaScript · PHP · MySQL
 
