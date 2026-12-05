@@ -21,6 +21,12 @@ A series of AI tools that come together in one **AI Integration Platform**:
 | [App Builder](https://github.com/Gagandeep254/app-builder) | Turns an app idea into a working Streamlit app, runs it headless, clicks every button and repairs what breaks | Live |
 | [AI Integration Platform](https://github.com/Gagandeep254/ai-integration-platform) | All of the above in one place: workflows that chain the tools (one topic becomes a blog post, a LinkedIn post and an email), background jobs, history, one API and one web app | Live |
 
+## Other AI projects
+
+| Project | What it does |
+|---|---|
+| [InsightPilot](https://github.com/Gagandeep254/insightpilot) | A multi-agent AI data analyst. Ask a business question in plain English: agents plan the analysis, write and run guard-railed SQL, check their own numbers and write an executive report with charts. Runs free on Gemini with automatic failover to a second model and then to local Ollama |
+
 ## Machine learning projects
 
 | Project | What it does |
