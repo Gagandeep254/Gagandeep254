@@ -27,6 +27,7 @@ A series of AI tools that come together in one **AI Integration Platform**:
 |---|---|
 | [InsightPilot](https://github.com/Gagandeep254/insightpilot) | A multi-agent AI data analyst. Ask a business question in plain English: agents plan the analysis, write and run guard-railed SQL, check their own numbers and write an executive report with charts. Runs free on Gemini with automatic failover to a second model and then to local Ollama |
 | [DocChat](https://github.com/Gagandeep254/docchat-rag) | RAG over your own documents (PDF, Word, Markdown, HTML). Hybrid retrieval (dense + BM25 + rerank) on Qdrant, answers with numbered citations, says "I couldn't find that" instead of guessing, and an evaluation harness with a CI quality gate |
+| [AI Copilot Studio](https://github.com/Gagandeep254/ai-copilot-studio) | A full-stack AI assistant for developers (React + FastAPI + MongoDB): code review and fixes, an AI mentor, cold emails with reply simulation, LinkedIn posts, project scaffolds, history and analytics, with login. Runs free on a local model |
 
 ## Machine learning projects
 
@@ -42,7 +43,7 @@ A series of AI tools that come together in one **AI Integration Platform**:
 
 **MLOps:** scikit-learn · XGBoost · MLflow · Optuna · SHAP · Evidently
 
-**Web:** HTML · CSS · JavaScript · PHP · MySQL
+**Web:** HTML · CSS · JavaScript · React · PHP · MySQL · MongoDB
 
 ## Currently learning
 
