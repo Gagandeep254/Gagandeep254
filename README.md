@@ -17,8 +17,8 @@ A series of AI tools that come together in one **AI Integration Platform**:
 |---|---|---|
 | [Blog Writing Agent](https://github.com/Gagandeep254/blog-writing-agent) | Multi-step agent that writes SEO-ready blog posts on target length, with an editor review, revisions and an honest quality report | Live |
 | [LinkedIn Post Generator](https://github.com/Gagandeep254/linkedin-post-generator) | Turns an idea or an article into ready-to-publish LinkedIn posts, with the hook before "see more", the right length and an editor review | Live |
-| [AI Email Generator](https://github.com/Gagandeep254/ai-email-generator) | Turns a goal and a few key points into a ready-to-send email: every point covered, a subject that works, and an honest quality score | Live |
-| [AI App Builder](https://github.com/Gagandeep254/ai-app-builder) | Turns an app idea into a working Streamlit app, runs it headless, clicks every button and repairs what breaks | Live |
+| [Email Generator](https://github.com/Gagandeep254/email-generator) | Turns a goal and a few key points into a ready-to-send email: every point covered, a subject that works, and an honest quality score | Live |
+| [App Builder](https://github.com/Gagandeep254/app-builder) | Turns an app idea into a working Streamlit app, runs it headless, clicks every button and repairs what breaks | Live |
 | [AI Integration Platform](https://github.com/Gagandeep254/ai-integration-platform) | All of the above in one place: workflows that chain the tools (one topic becomes a blog post, a LinkedIn post and an email), background jobs, history, one API and one web app | Live |
 
 ## Tech I work with
