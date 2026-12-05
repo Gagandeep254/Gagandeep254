@@ -26,6 +26,7 @@ A series of AI tools that come together in one **AI Integration Platform**:
 | Project | What it does |
 |---|---|
 | [InsightPilot](https://github.com/Gagandeep254/insightpilot) | A multi-agent AI data analyst. Ask a business question in plain English: agents plan the analysis, write and run guard-railed SQL, check their own numbers and write an executive report with charts. Runs free on Gemini with automatic failover to a second model and then to local Ollama |
+| [DocChat](https://github.com/Gagandeep254/docchat-rag) | RAG over your own documents (PDF, Word, Markdown, HTML). Hybrid retrieval (dense + BM25 + rerank) on Qdrant, answers with numbered citations, says "I couldn't find that" instead of guessing, and an evaluation harness with a CI quality gate |
 
 ## Machine learning projects
 
