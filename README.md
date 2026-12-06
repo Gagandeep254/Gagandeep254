@@ -53,4 +53,4 @@ A series of AI tools that come together in one **AI Integration Platform**:
 
 ## Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Gagandeep%20Kaur-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gagandeep-kaur-a2784a354)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Gagandeep%20Kaur-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gagandeep-kaur-ai)
