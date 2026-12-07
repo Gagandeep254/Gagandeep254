@@ -26,14 +26,14 @@ A series of AI tools that come together in one **AI Integration Platform**:
 | Project | What it does |
 |---|---|
 | [InsightPilot](https://github.com/Gagandeep254/insightpilot) | A multi-agent AI data analyst. Ask a business question in plain English: agents plan the analysis, write and run guard-railed SQL, check their own numbers and write an executive report with charts. Runs free on Gemini with automatic failover to a second model and then to local Ollama |
-| [DocChat](https://github.com/Gagandeep254/docchat-rag) | RAG over your own documents (PDF, Word, Markdown, HTML). Hybrid retrieval (dense + BM25 + rerank) on Qdrant, answers with numbered citations, says "I couldn't find that" instead of guessing, and an evaluation harness with a CI quality gate |
+| [DocChat](https://github.com/Gagandeep254/docchat-rag) | RAG over your own documents (PDF, Word, Markdown, HTML). Hybrid retrieval (dense + BM25 + rerank) on Qdrant, answers with numbered citations, says "I couldn't find that" instead of guessing, and an evaluation harness with a CI quality gate. **[Live demo](https://gagandeep-docchat.streamlit.app)** |
 | [AI Copilot Studio](https://github.com/Gagandeep254/ai-copilot-studio) | A full-stack AI assistant for developers (React + FastAPI + MongoDB): code review and fixes, an AI mentor, cold emails with reply simulation, LinkedIn posts, project scaffolds, history and analytics, with login. Runs free on a local model |
 
 ## Machine learning projects
 
 | Project | What it does |
 |---|---|
-| [Customer Churn Prediction (MLOps)](https://github.com/Gagandeep254/churn-mlops) | Predicts which telecom customers will leave and explains why. Optuna-tuned models, MLflow tracking and model registry, a FastAPI service with SHAP reasons, a Streamlit app, Docker, CI and drift monitoring. Catches 78% of churners (ROC-AUC 0.84) |
+| [Customer Churn Prediction (MLOps)](https://github.com/Gagandeep254/churn-mlops) | Predicts which telecom customers will leave and explains why. Optuna-tuned models, MLflow tracking and model registry, a FastAPI service with SHAP reasons, a Streamlit app, Docker, CI and drift monitoring. Catches 78% of churners (ROC-AUC 0.84). **[Live demo](https://gagandeep-churn-prediction.streamlit.app)** |
 
 ## Tech I work with
 
